@@ -1,0 +1,37 @@
+[
+  {
+    "date": "2025-11-09",
+    "startTime": "09:00",
+    "endTime": "10:30",
+    "color": "#f6be23",
+    "title": "Daily Standup"
+  },
+  {
+    "date": "2025-11-09",
+    "startTime": "11:00",
+    "endTime": "12:00",
+    "color": "#22c55e",
+    "title": "Client Call"
+  },
+  {
+    "date": "2025-11-08",
+    "startTime": "16:00",
+    "endTime": "5:00",
+    "color": "#22c55e",
+    "title": "Assignment Submit"
+  },
+  {
+    "date": "2025-11-10",
+    "startTime": "14:00",
+    "endTime": "15:30",
+    "color": "#3b82f6",
+    "title": "Design Review"
+  },
+  {
+    "date": "2025-11-10",
+    "startTime": "14:30",
+    "endTime": "15:00",
+    "color": "#ef4444",
+    "title": "Overlapping Event"
+  }
+]
